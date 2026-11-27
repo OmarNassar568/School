@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Course Explorer</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1>Course Explorer</h1>
+
+  <h2>Load Courses (JSON)</h2>
+  <input type="file" id="file-input">
+  <p id="error-message"></p>
+  <p id="warning-message"></p>
+
+  <h2>Sort and Filter</h2>
+  <div id="controls">
+    <label for="filter-department">Department:</label>
+    <select id="filter-department">
+      <option value="">All</option>
+    </select>
+
+    <label for="filter-level">Level:</label>
+    <select id="filter-level">
+      <option value="">All</option>
+    </select>
+
+    <label for="filter-credits">Credits:</label>
+    <select id="filter-credits">
+      <option value="">All</option>
+    </select>
+
+    <label for="filter-instructor">Instructor:</label>
+    <select id="filter-instructor">
+      <option value="">All</option>
+    </select>
+
+    <label for="sort-select">Sort By:</label>
+    <select id="sort-select">
+      <option value="none">None</option>
+      <option value="id-asc">ID (A–Z)</option>
+      <option value="id-desc">ID (Z–A)</option>
+      <option value="title-asc">Title (A–Z)</option>
+      <option value="title-desc">Title (Z–A)</option>
+      <option value="semester-asc">Semester (Earliest first)</option>
+      <option value="semester-desc">Semester (Latest first)</option>
+    </select>
+  </div>
+
+  <div id="content">
+    <ul id="course-list"></ul>
+    <div id="course-details"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

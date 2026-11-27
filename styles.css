@@ -1,0 +1,91 @@
+body {
+  margin: 8px;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  text-align: center;
+}
+
+h2 {
+  background-color: #f9f9f9;
+}
+
+/* Empty messages take up no space, so only the message that is in use shows. */
+#error-message {
+  margin: 10px 0 0 0;
+  color: red;
+  font-weight: bold;
+}
+
+#warning-message {
+  margin: 10px 0 0 0;
+  color: #b35900;
+  font-weight: bold;
+}
+
+#controls select {
+  margin-right: 10px;
+}
+
+/* Two columns: the list on the left and the details on the right. */
+#content {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin-top: 20px;
+  align-items: flex-start;
+}
+
+#course-list {
+  flex: 1 1 320px;
+  max-height: 36rem;
+  margin: 0;
+  padding: 0;
+  overflow-y: auto;
+  list-style: none;
+  color: #666;
+}
+
+#course-list li {
+  margin-bottom: 8px;
+}
+
+#course-list button {
+  display: block;
+  width: 100%;
+  padding: 14px 12px;
+  text-align: left;
+  font-family: Arial, sans-serif;
+  font-size: 1.1rem;
+  color: #111;
+  background-color: #f9f9f9;
+  border: 1px solid #ddd;
+  cursor: pointer;
+}
+
+#course-list button:hover {
+  background-color: #eeeeee;
+}
+
+/* The button that was last clicked stays shaded. */
+#course-list button:focus {
+  background-color: #e3e3e3;
+  border-color: #888;
+}
+
+#course-details {
+  flex: 1 1 400px;
+  min-height: 20rem;
+  padding: 16px 20px;
+  background-color: #f9f9f9;
+  border: 1px solid #ddd;
+}
+
+#course-details h3 {
+  margin: 1em 0;
+}
+
+#course-details p {
+  margin: 0.8em 0;
+}
