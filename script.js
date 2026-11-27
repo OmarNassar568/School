@@ -245,7 +245,7 @@ function handleFileSelected(event) {
 
 /*Swaps in the new courses and redraws everything, or shows the error
  if the file didn't work
- 
+*/
 function loadCourses(text) {
   clearMessages();
   let result = parseCourses(text);
